@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Elamukil R, Final-Year ECE Student">
+  <title>Elamukil R | Personal Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7fb;
+      color: #263238;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #172554;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h2 {
+      color: #93c5fd;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #93c5fd;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 82px 20px;
+      color: white;
+      background: linear-gradient(135deg, #172554, #2563eb);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+    }
+
+    .hero .location {
+      margin-top: 12px;
+      color: #dbeafe;
+      font-size: .95rem;
+    }
+
+    section {
+      padding: 54px 10%;
+    }
+
+    section h2 {
+      color: #1d4ed8;
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      margin-bottom: 18px;
+      border-radius: 12px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, .07);
+    }
+
+    .card h3 {
+      color: #172554;
+      margin-bottom: 8px;
+    }
+
+    .muted {
+      color: #64748b;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+
+    .skill-group {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, .06);
+    }
+
+    .skill-group h3 {
+      color: #172554;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #dbeafe;
+      color: #1e40af;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: .9rem;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      background: #172554;
+      color: white;
+    }
+
+    section[id] { scroll-margin-top: 100px; }
+    a:focus-visible { outline: 3px solid #60a5fa; outline-offset: 4px; }
+    @media (max-width: 650px) {
+      header { position: static; }
+      section[id] { scroll-margin-top: 12px; }
+      .skills-grid { grid-template-columns: minmax(0, 1fr); }
+      header {
+        justify-content: center;
+        text-align: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      section {
+        padding: 38px 6%;
+      }
+
+      .hero {
+        padding: 62px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Elamukil R</h2>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Internships</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <div class="hero">
+      <h1>Welcome to My Portfolio</h1>
+      <p>Final-Year ECE Student | Embedded Systems &amp; IoT | Python | RF &amp; Antenna Design</p>
+      <p class="location">Thanjavur, Tamil Nadu, India</p>
+    </div>
+
+    <section id="about">
+      <h2>About Me</h2>
+
+      <div class="card">
+        <p>
+          I am Elamukil R, a final-year Electronics and Communication Engineering
+          student at Government College of Engineering, Thanjavur, with a current
+          CGPA of 8.27. I have hands-on experience in Embedded Systems, IoT,
+          Python, and RF &amp; Antenna Design using Ansys HFSS and CST Studio Suite.
+          I have built IoT monitoring and control systems and worked on a textile
+          antenna for wearable patient monitoring. I am interested in fresher
+          opportunities in Embedded Systems, IoT, and software development.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <div class="card">
+        <h3>Bachelor of Engineering (B.E.) – Electronics and Communication Engineering</h3>
+        <p>Government College of Engineering, Thanjavur</p>
+        <p><strong>Current CGPA:</strong> 8.27 / 10</p>
+        <p class="muted">Final Year</p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h3>Programming &amp; Web</h3>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Embedded Systems &amp; IoT</h3>
+          <div class="tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Raspberry Pi</span>
+            <span class="tag">MQTT</span>
+            <span class="tag">Sensors</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>AI &amp; Computer Vision</h3>
+          <div class="tags">
+            <span class="tag">YOLOv8</span>
+            <span class="tag">OpenCV</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>RF &amp; Antenna Design</h3>
+          <div class="tags">
+            <span class="tag">RF Fundamentals</span>
+            <span class="tag">Antenna Design &amp; Simulation</span>
+            <span class="tag">Ansys HFSS</span>
+            <span class="tag">CST Studio Suite</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Tools &amp; Platforms</h3>
+          <div class="tags">
+            <span class="tag">Arduino IDE</span>
+            <span class="tag">Wokwi</span>
+            <span class="tag">ThingSpeak</span>
+            <span class="tag">GCP Fundamentals</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Productivity &amp; Soft Skills</h3>
+          <div class="tags">
+            <span class="tag">MS Excel</span>
+            <span class="tag">MS PowerPoint</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Communication</span>
+            <span class="tag">Presentation</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Adaptability</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="card">
+        <h3>IoT Patient Monitoring System using Textile Antenna</h3>
+        <p>Designed a textile-based antenna for wearable IoT patient monitoring, focusing on RF performance.</p>
+      </div>
+
+      <div class="card">
+        <h3>Smart Industry Light Monitoring and Control System</h3>
+        <p>Developed an IoT system to monitor and control industrial lighting using sensors and embedded systems.</p>
+      </div>
+
+      <div class="card">
+        <h3>Smart Welfare &amp; Digital Public Infrastructure Platform</h3>
+        <p>Developed a digital platform concept to improve access to welfare services and public infrastructure.</p>
+      </div>
+
+      <div class="card">
+        <h3>Connect Hub – IoT Device Monitoring and Control Platform</h3>
+        <p>Developed an IoT platform to connect, control, and monitor devices remotely through a unified interface.</p>
+      </div>
+
+      <div class="card">
+        <h3>ZYRON'26 Photobooth &amp; Gallery Website</h3>
+        <p>Developed a photobooth and gallery website for the ZYRON'26 event.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Internship Experience</h2>
+
+      <div class="card">
+        <h3>Intern – BSNL, Thanjavur</h3>
+        <ul>
+          <li>Observed network operations and communication equipment in a live telecommunication environment.</li>
+          <li>Learned basics of telecommunication systems, networking infrastructure, and troubleshooting.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>RF &amp; Antenna Design Intern – SASTRA Deemed University</h3>
+        <p>Studied RF fundamentals and antenna design concepts and their applications in wireless communication and IoT.</p>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+
+      <div class="card">
+        <ul>
+          <li>Basics of Python – Infosys Springboard, 2026</li>
+          <li>CST Studio Suite Hands-on Training – Trellisign Technologies, 2026</li>
+          <li>Essential Google Cloud Infrastructure: Foundation – Google Cloud</li>
+          <li>Generative AI Mastermind – Outskill</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+
+      <div class="card">
+        <ul>
+          <li><strong>First Prize</strong> – Naan Mudhalvan (NM) Hackathon, St. Joseph's College, Thanjavur (IoT project)</li>
+          <li><strong>First Prize</strong> – Ideathon, Anjalai Ammal Mahalingam Engineering College</li>
+          <li><strong>Second Prize</strong> – Kalai Kalloori Thiruvizha, Government College of Engineering, Thanjavur (Smart Industry Light Monitoring and Control System)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+
+      <div class="card">
+        <p><strong>Email:</strong>
+          <a href="mailto:mukilias@gmail.com">mukilias@gmail.com</a>
+        </p>
+
+        <p><strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/elamukil-r" target="_blank" rel="noopener noreferrer">
+            linkedin.com/in/elamukil-r
+          </a>
+        </p>
+
+        <p><strong>Location:</strong> Thanjavur, Tamil Nadu, India</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Elamukil R | Personal Portfolio</p>
+  </footer>
+
+</body>
+</html>
